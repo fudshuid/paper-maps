@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "static", "runtimeExecutable": "python3", "runtimeArgs": ["-m","http.server","8770"], "port": 8770 },
+    { "name": "davis", "runtimeExecutable": "python3", "runtimeArgs": ["-m","http.server"], "port": 8788, "autoPort": true }
+  ]
+}

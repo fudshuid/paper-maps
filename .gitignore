@@ -1,0 +1,12 @@
+# Keep the repo to the viewers + their image assets only.
+# --- large source files GitHub will reject or that aren't needed for viewing ---
+*.pdf
+*.docx
+*.mp4
+assets/*/media/          # supplementary videos (SV1.mp4 is 247 MB > GitHub's 100 MB limit)
+
+# --- local build scratch (optional) ---
+.DS_Store
+**/.DS_Store
+PaperDiagram_pipeline.*
+pipeline_diagram.dot
